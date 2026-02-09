@@ -1,0 +1,7 @@
+{
+  "name": "Uniqy - Pro Product Variant Generator",
+  "description": "A high-end image modification system for e-commerce sellers, designed to create unique product photo variations using Gemini 2.5 Flash Image. Preserve product integrity while bypassing duplicate detection.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
